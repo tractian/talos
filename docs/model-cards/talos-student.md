@@ -33,7 +33,7 @@ title: "Talos student (int8 ONNX)"
 type: guide
 status: stable
 generated:
-  by: "human:canyon"
+  by: "human:canyon-tractian"
   at: "2026-10-22T12:34:19Z"
 ---
 

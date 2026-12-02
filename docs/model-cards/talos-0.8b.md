@@ -34,7 +34,7 @@ title: "Talos-0.8B"
 type: guide
 status: stable
 generated:
-  by: "human:canyon"
+  by: "human:canyon-tractian"
   at: "2026-10-22T12:34:19Z"
 ---
 
