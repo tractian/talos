@@ -1,3 +1,12 @@
+---
+title: "The ledger"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # The ledger
 
 Every decision is one row in an append-only JSONL file with a sha256 hash chain. The file is the record a person can check: who asked, what for, what the gate did, why, and what the model thought.

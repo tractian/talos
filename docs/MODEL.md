@@ -1,3 +1,12 @@
+---
+title: "The model"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # The model
 
 Talos is a System One decision model: it answers a fixed set of typed questions about one request in a single forward pass and returns calibrated probabilities. It does not generate text. It cannot be prompted.

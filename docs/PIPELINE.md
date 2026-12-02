@@ -1,3 +1,12 @@
+---
+title: "Gate pipeline"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Gate pipeline
 
 Order is fixed. Each stage can only make the outcome stricter than the previous one.

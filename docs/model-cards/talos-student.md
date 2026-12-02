@@ -29,6 +29,12 @@ model-index:
           - type: accuracy
             value: 0.922
             name: "4-way action accuracy"
+title: "Talos student (int8 ONNX)"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
 ---
 
 # Talos student (int8 ONNX)

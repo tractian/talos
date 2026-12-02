@@ -1,3 +1,12 @@
+---
+title: "How Talos is measured"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # How Talos is measured
 
 Numbers in the README come from a held-out test: one whole plant family and three agent personas that never appeared in training, rendered both with and without a register map. The evaluation suite itself is not published; the method is.

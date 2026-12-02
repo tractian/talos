@@ -1,3 +1,12 @@
+---
+title: "Schema"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Schema
 
 One request, one typed state, one fixed question set. The schema is the product: any gateway that can emit a `Request` and a `Context` can use any Talos model.

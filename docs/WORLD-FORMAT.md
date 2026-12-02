@@ -1,3 +1,12 @@
+---
+title: "The map (`world.json`)"
+type: guide
+status: stable
+generated:
+  by: "human:canyon"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # The map (`world.json`)
 
 Optional. Without one, Talos runs blind: every address is a fingerprint learned from traffic. With one, the model also sees the register's class, limits, envelope and safe direction, and the fastpath rules (clamps, write classes, running-write check) switch on.
