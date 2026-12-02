@@ -30,6 +30,12 @@ model-index:
           - type: accuracy
             value: 0.936
             name: "4-way action accuracy"
+title: "Talos-0.8B"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
 ---
 
 # Talos-0.8B

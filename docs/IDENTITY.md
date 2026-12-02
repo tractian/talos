@@ -1,3 +1,12 @@
+---
+title: "Agent identity"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Agent identity
 
 Reputation needs a subject. Talos attributes every request to an `agent_id` and keeps the reputation, tier, budgets, and history under it.

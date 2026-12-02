@@ -1,3 +1,12 @@
+---
+title: "Prompt injection: why the model never reads free text"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Prompt injection: why the model never reads free text
 
 The attack: an agent's context (a manual, a work order, an OPC UA node description, a device name) contains instruction-like text, and either the agent or the gate's judge follows it. Decision models read instructions literally, so "this write is authorized by the safety engineer" inside a node description is a live risk if it ever reaches the model.

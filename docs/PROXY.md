@@ -1,3 +1,12 @@
+---
+title: "The Modbus TCP proxy"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # The Modbus TCP proxy
 
 A transparent proxy in front of a Modbus TCP controller. Clients point at the proxy instead of the PLC. Standard library only; no PLC driver needed.

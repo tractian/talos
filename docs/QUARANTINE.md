@@ -1,3 +1,12 @@
+---
+title: "Quarantine (the abstain band, made operational)"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Quarantine (the abstain band, made operational)
 
 Network people already run this pattern. Cisco ISE Adaptive Network Control applies a quarantine policy to an endpoint on a security event and issues a Change of Authorization so the access device re-authorizes it into a restricted VLAN or SGT; release returns it to its normal access. UniFi does the coarse version with client isolation and per-client block. Talos does the same for agents, but graded, and driven by a calibrated score instead of a signature.

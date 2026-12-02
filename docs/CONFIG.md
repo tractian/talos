@@ -1,3 +1,12 @@
+---
+title: "Configuration reference"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Configuration reference
 
 Everything is a Python dataclass with defaults. The proxy exposes the common ones as flags; a library user builds the objects directly.

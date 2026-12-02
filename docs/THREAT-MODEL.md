@@ -1,3 +1,12 @@
+---
+title: "Threat model"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Threat model
 
 What Talos is for, what it assumes, and what it does not do. Read this before putting it in front of anything that moves.

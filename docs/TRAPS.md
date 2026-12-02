@@ -1,3 +1,12 @@
+---
+title: "Trap registers"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Trap registers
 
 A trap is an address no legitimate client has any reason to touch. It is declared in the map (`"cls": "trap"` or `"is_trap": true`) and, in the Modbus proxy, it is just a holding register that happens to exist. Nothing announces it.

@@ -1,3 +1,12 @@
+---
+title: "Quickstart"
+type: guide
+status: stable
+generated:
+  by: "human:canyon-tractian"
+  at: "2026-10-22T12:34:19Z"
+---
+
 # Quickstart
 
 Five minutes, one laptop, no PLC. A fake controller, Talos in front of it, and a misbehaving client.
